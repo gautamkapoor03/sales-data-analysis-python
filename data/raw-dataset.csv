@@ -1,0 +1,1001 @@
+order_id,order_date,region,category,product,quantity,unit_price,revenue,customer_id
+1000,2023-04-13,East,Electronics,Headphones,3,301.0,903.0,2901
+1001,2023-12-15,South,Clothing,Jeans,2,232.59,465.18,2260
+1002,2023-09-28,West,Electronics,Headphones,2,495.08,990.16,2012
+1003,2023-04-17,North,Electronics,Headphones,2,53.06,106.12,2318
+1004,2023-03-13,North,Clothing,Jeans,5,11.33,56.65,2776
+1005,2023-07-08,West,Beauty,Face Cream,3,241.85,725.55,2549
+1006,2023-01-21,East,Clothing,Sneakers,3,180.95,542.85,2816
+1007,2023-04-13,West,Electronics,Smartphone,5,417.0,2085.0,2235
+1008,2023-05-02,South,Home,Lamp,2,70.91,141.82,2375
+1009,2023-08-03,North,Clothing,Jacket,3,469.79,1409.37,2587
+1010,2023-11-27,North,Electronics,Smartwatch,3,42.58,127.74,2295
+1011,2023-03-29,East,Home,Lamp,4,422.5,1690.0,2839
+1012,2023-04-10,North,Electronics,Smartwatch,3,399.68,1199.04,2269
+1013,2023-12-26,East,Sports,Football,4,90.19,360.76,2724
+1014,2023-06-01,South,Beauty,Lipstick,5,409.14,2045.7,2378
+1015,2023-05-11,South,Electronics,Headphones,2,454.85,909.7,2600
+1016,2023-05-30,South,Home,Blender,5,298.27,1491.35,2401
+1017,2023-11-05,East,Electronics,Smartwatch,3,315.81,947.43,2864
+1018,2023-09-15,South,Sports,Dumbbells,1,123.78,123.78,2224
+1019,2023-12-10,South,Home,Lamp,2,276.34,552.68,2615
+1020,2023-10-21,South,Home,Blender,3,276.0,828.0,2197
+1021,2023-07-11,South,Beauty,Face Cream,3,317.58,952.74,2967
+1022,2023-10-04,East,Sports,Tennis Racket,2,78.24,156.48,2014
+1023,2023-06-10,East,Beauty,Face Cream,5,252.76,1263.8,2477
+1024,2023-11-10,North,Electronics,Smartphone,3,396.41,1189.23,2549
+1025,2023-01-22,East,Home,Coffee Maker,1,162.74,162.74,2996
+1026,2023-09-10,East,Electronics,Smartphone,3,374.53,1123.59,2253
+1027,2023-08-24,West,Clothing,Sneakers,4,289.25,1157.0,2521
+1028,2023-12-11,East,Sports,Yoga Mat,5,439.62,2198.1,2864
+1029,2023-02-18,East,Clothing,Jeans,5,64.21,321.05,2227
+1030,2023-02-28,West,Beauty,Shampoo,5,72.47,362.35,2695
+1031,2023-06-19,South,Home,Vacuum,5,274.53,1372.65,2156
+1032,2023-07-07,North,Beauty,Shampoo,4,363.9,1455.6,2129
+1033,2023-09-28,South,Electronics,Headphones,3,324.16,972.48,2754
+1034,2023-07-09,North,Clothing,Sneakers,4,275.93,1103.72,2810
+1035,2023-06-24,West,Sports,Tennis Racket,3,179.39,538.17,2010
+1036,2023-02-20,North,Beauty,Lipstick,2,177.84,355.68,2133
+1037,2023-12-30,East,Electronics,Laptop,2,474.17,948.34,2395
+1038,2023-02-24,West,Electronics,Laptop,2,297.25,594.5,2957
+1039,2023-09-01,North,Clothing,Sneakers,2,309.61,619.22,2622
+1040,2023-11-16,North,Home,Vacuum,4,300.55,1202.2,2355
+1041,2023-05-11,South,Home,Vacuum,4,397.14,1588.56,2804
+1042,2023-11-03,North,Home,Vacuum,2,387.91,775.82,2798
+1043,2023-05-15,West,Beauty,Lipstick,2,43.77,87.54,2050
+1044,2023-01-21,East,Electronics,Headphones,5,61.08,305.4,2296
+1045,2023-11-25,North,Home,Vacuum,3,230.91,692.73,2813
+1046,2023-06-16,North,Clothing,T-Shirt,5,492.57,2462.85,2621
+1047,2023-10-01,South,Sports,Football,4,71.08,284.32,2824
+1048,2023-03-30,South,Clothing,Sneakers,1,436.25,436.25,2566
+1049,2023-11-12,South,Home,Coffee Maker,3,299.72,899.16,2660
+1050,2023-01-14,East,Beauty,Face Cream,1,374.68,374.68,2201
+1051,2023-08-30,West,Sports,Dumbbells,4,396.02,1584.08,2665
+1052,2023-09-22,North,Beauty,Shampoo,1,65.99,65.99,2243
+1053,2023-12-12,North,Clothing,Jeans,1,433.12,433.12,2805
+1054,2023-02-22,South,Home,Blender,2,238.19,476.38,2474
+1055,2023-12-06,North,Beauty,Face Cream,2,460.04,920.08,2639
+1056,2023-04-02,South,Electronics,Headphones,3,26.09,78.27,2762
+1057,2023-09-21,East,Electronics,Headphones,3,131.63,394.89,2024
+1058,2023-02-04,East,Electronics,Smartphone,4,215.27,861.08,2855
+1059,2023-07-25,South,Sports,Yoga Mat,1,187.57,187.57,2062
+1060,2023-03-22,South,Beauty,Shampoo,3,319.81,959.43,2155
+1061,2023-02-19,South,Sports,Tennis Racket,2,335.13,670.26,2966
+1062,2023-12-26,West,Electronics,Headphones,1,480.92,480.92,2688
+1063,2023-01-02,West,Home,Coffee Maker,4,213.17,852.68,2475
+1064,2023-02-23,North,Sports,Football,5,100.39,501.95,2326
+1065,2023-04-16,East,Electronics,Smartwatch,1,161.87,161.87,2989
+1066,2023-09-17,South,Electronics,Smartphone,3,112.85,338.55,2722
+1067,2023-11-06,South,Clothing,Sneakers,5,316.24,1581.2,2476
+1068,2023-07-10,East,Sports,Yoga Mat,3,42.2,126.6,2589
+1069,2023-08-06,North,Sports,Yoga Mat,3,232.11,696.33,2193
+1070,2023-02-13,North,Sports,Football,4,245.73,982.92,2221
+1071,2023-06-11,North,Beauty,Perfume,3,86.07,258.21,2896
+1072,2023-07-21,West,Clothing,Jeans,5,47.0,235.0,2642
+1073,2023-09-27,South,Sports,Tennis Racket,2,142.66,285.32,2877
+1074,2023-12-17,South,Sports,Football,2,210.28,420.56,2086
+1075,2023-10-31,West,Sports,Football,4,421.5,1686.0,2390
+1076,2023-09-28,East,Home,Coffee Maker,5,209.91,1049.55,2312
+1077,2023-08-03,South,Sports,Tennis Racket,3,123.23,369.69,2442
+1078,2023-09-09,South,Clothing,Jacket,5,301.57,1507.85,2760
+1079,2023-07-09,East,Electronics,Headphones,5,97.49,487.45,2608
+1080,2023-10-23,West,Electronics,Headphones,4,126.71,506.84,2417
+1081,2023-08-01,North,Beauty,Face Cream,3,129.15,387.45,2077
+1082,2023-07-27,South,Beauty,Perfume,3,481.7,1445.1,2499
+1083,2023-08-25,South,Electronics,Headphones,5,79.13,395.65,2909
+1084,2023-12-04,South,Sports,Football,2,16.37,32.74,2774
+1085,2023-02-22,North,Beauty,Perfume,1,111.86,111.86,2146
+1086,2023-10-07,East,Sports,Dumbbells,5,439.46,2197.3,2284
+1087,2023-08-05,South,Clothing,Jacket,4,354.93,1419.72,2896
+1088,2023-09-09,South,Home,Coffee Maker,5,177.49,887.45,2745
+1089,2023-07-07,East,Home,Coffee Maker,2,187.9,375.8,2118
+1090,2023-02-10,West,Electronics,Headphones,4,417.02,1668.08,2804
+1091,2023-06-06,North,Beauty,Perfume,1,223.7,223.7,2939
+1092,2023-01-15,East,Beauty,Face Cream,3,474.74,1424.22,2853
+1093,2023-10-28,North,Clothing,Jacket,4,78.66,314.64,2713
+1094,2023-03-06,East,Clothing,Jacket,3,448.33,1344.99,2127
+1095,2023-12-11,East,Clothing,Sneakers,1,247.54,247.54,2208
+1096,2023-11-23,East,Beauty,Perfume,1,275.4,275.4,2236
+1097,2023-01-09,East,Electronics,Smartphone,1,136.36,136.36,2757
+1098,2023-12-10,South,Electronics,Headphones,3,216.63,649.89,2665
+1099,2023-05-09,South,Home,Lamp,2,451.28,902.56,2609
+1100,2023-05-16,East,Home,Vacuum,5,19.01,95.05,2145
+1101,2023-03-04,East,Beauty,Shampoo,5,409.38,2046.9,2040
+1102,2023-05-19,West,Electronics,Headphones,2,281.55,563.1,2152
+1103,2023-03-22,North,Home,Blender,2,362.9,725.8,2628
+1104,2023-06-12,East,Home,Vacuum,2,78.61,157.22,2026
+1105,2023-10-16,West,Clothing,Sneakers,1,140.58,140.58,2730
+1106,2023-09-18,North,Beauty,Perfume,2,304.25,608.5,2820
+1107,2023-08-19,North,Electronics,Smartphone,2,458.06,916.12,2921
+1108,2023-02-10,West,Home,Vacuum,5,197.74,988.7,2633
+1109,2023-01-28,East,Clothing,T-Shirt,2,91.48,182.96,2362
+1110,2023-05-15,East,Home,Blender,1,50.57,50.57,2291
+1111,2023-07-20,North,Clothing,Jeans,3,130.22,390.66,2148
+1112,2023-11-24,South,Home,Coffee Maker,3,151.46,454.38,2511
+1113,2023-09-25,South,Clothing,Jeans,4,362.33,1449.32,2806
+1114,2023-02-02,South,Sports,Football,3,475.16,1425.48,2054
+1115,2023-02-17,South,Home,Coffee Maker,5,247.04,1235.2,2761
+1116,2023-03-03,North,Home,Vacuum,4,274.52,1098.08,2466
+1117,2023-08-04,West,Sports,Football,3,422.35,1267.05,2848
+1118,2023-10-20,West,Clothing,Jeans,3,302.45,907.35,2481
+1119,2023-04-09,South,Home,Lamp,1,387.75,387.75,2500
+1120,2023-06-21,South,Clothing,T-Shirt,1,46.82,46.82,2016
+1121,2023-12-26,East,Sports,Dumbbells,1,252.79,252.79,2938
+1122,2023-08-02,East,Electronics,Laptop,2,235.24,470.48,2802
+1123,2023-02-04,East,Beauty,Shampoo,3,48.11,144.33,2107
+1124,2023-08-15,East,Electronics,Headphones,4,484.17,1936.68,2101
+1125,2023-04-11,North,Clothing,Jacket,2,60.52,121.04,2612
+1126,2023-05-11,East,Electronics,Smartwatch,4,405.64,1622.56,2816
+1127,2023-09-14,North,Home,Coffee Maker,5,397.11,1985.55,2568
+1128,2023-01-05,East,Sports,Yoga Mat,1,100.72,100.72,2317
+1129,2023-08-06,North,Electronics,Smartwatch,3,368.79,1106.37,2660
+1130,2023-09-12,East,Beauty,Face Cream,1,332.8,332.8,2373
+1131,2023-12-25,East,Sports,Football,1,452.65,452.65,2267
+1132,2023-10-10,North,Beauty,Lipstick,3,493.96,1481.88,2876
+1133,2023-07-26,West,Home,Lamp,2,29.32,58.64,2777
+1134,2023-01-15,East,Home,Coffee Maker,1,98.48,98.48,2980
+1135,2023-12-12,South,Beauty,Face Cream,2,163.3,326.6,2334
+1136,2023-02-11,South,Sports,Tennis Racket,5,368.2,1841.0,2882
+1137,2023-06-28,West,Beauty,Lipstick,2,216.66,433.32,2476
+1138,2023-03-04,East,Beauty,Perfume,2,375.08,750.16,2371
+1139,2023-12-18,West,Home,Vacuum,3,166.36,499.08,2489
+1140,2023-08-19,West,Beauty,Lipstick,1,328.58,328.58,2151
+1141,2023-08-29,South,Sports,Tennis Racket,3,284.73,854.19,2812
+1142,2023-02-21,South,Beauty,Shampoo,2,443.65,887.3,2170
+1143,2023-04-06,East,Electronics,Laptop,2,365.14,730.28,2363
+1144,2023-08-10,East,Electronics,Smartphone,1,273.82,273.82,2981
+1145,2023-08-19,South,Clothing,Jeans,1,371.55,371.55,2160
+1146,2023-08-25,South,Electronics,Headphones,5,311.77,1558.85,2893
+1147,2023-05-23,West,Sports,Football,2,21.96,43.92,2169
+1148,2023-06-20,West,Sports,Yoga Mat,2,20.42,40.84,2758
+1149,2023-01-29,South,Sports,Tennis Racket,5,269.18,1345.9,2415
+1150,2023-02-05,North,Clothing,T-Shirt,3,44.31,132.93,2813
+1151,2023-01-13,South,Sports,Yoga Mat,4,35.82,143.28,2476
+1152,2023-06-09,North,Beauty,Shampoo,5,245.09,1225.45,2271
+1153,2023-11-23,North,Beauty,Face Cream,4,492.2,1968.8,2265
+1154,2023-07-06,West,Sports,Yoga Mat,1,174.82,174.82,2339
+1155,2023-08-31,West,Beauty,Lipstick,5,368.81,1844.05,2688
+1156,2023-03-27,West,Beauty,Shampoo,3,238.98,716.94,2375
+1157,2023-10-11,West,Clothing,Sneakers,2,155.19,310.38,2957
+1158,2023-03-07,East,Home,Vacuum,5,30.63,153.15,2704
+1159,2023-06-19,South,Beauty,Shampoo,5,493.98,2469.9,2584
+1160,2023-02-14,North,Home,Coffee Maker,1,201.9,201.9,2963
+1161,2023-03-03,East,Home,Vacuum,4,478.64,1914.56,2804
+1162,2023-05-14,North,Home,Lamp,5,136.9,684.5,2379
+1163,2023-10-11,South,Clothing,Jeans,3,452.82,1358.46,2225
+1164,2023-01-28,South,Sports,Yoga Mat,1,374.24,374.24,2771
+1165,2023-04-18,West,Electronics,Smartwatch,3,206.77,620.31,2860
+1166,2023-02-13,West,Home,Coffee Maker,5,417.01,2085.05,2365
+1167,2023-12-06,West,Electronics,Smartphone,2,33.0,66.0,2824
+1168,2023-10-13,West,Sports,Football,2,28.0,56.0,2505
+1169,2023-11-27,East,Sports,Football,3,414.84,1244.52,2516
+1170,2023-05-08,West,Home,Coffee Maker,5,318.59,1592.95,2726
+1171,2023-12-14,West,Beauty,Face Cream,1,263.95,263.95,2019
+1172,2023-08-19,West,Clothing,Jacket,2,267.27,534.54,2890
+1173,2023-07-09,West,Sports,Football,2,262.47,524.94,2849
+1174,2023-08-13,South,Home,Coffee Maker,1,85.41,85.41,2159
+1175,2023-10-10,North,Sports,Yoga Mat,3,119.98,359.94,2119
+1176,2023-05-01,North,Sports,Football,5,273.12,1365.6,2328
+1177,2023-04-26,West,Sports,Yoga Mat,4,294.24,1176.96,2609
+1178,2023-08-21,East,Clothing,T-Shirt,3,439.96,1319.88,2322
+1179,2023-09-16,South,Sports,Dumbbells,3,73.46,220.38,2648
+1180,2023-12-25,East,Sports,Dumbbells,3,478.27,1434.81,2331
+1181,2023-07-17,West,Sports,Dumbbells,2,406.66,813.32,2039
+1182,2023-05-17,West,Home,Blender,1,279.92,279.92,2954
+1183,2023-11-14,East,Electronics,Headphones,2,210.14,420.28,2974
+1184,2023-06-14,North,Clothing,T-Shirt,3,364.48,1093.44,2601
+1185,2023-08-13,South,Electronics,Smartphone,2,49.71,99.42,2315
+1186,2023-11-03,South,Electronics,Smartphone,5,448.3,2241.5,2972
+1187,2023-08-22,North,Clothing,Sneakers,1,40.14,40.14,2300
+1188,2023-06-21,West,Beauty,Face Cream,5,454.19,2270.95,2322
+1189,2023-06-01,South,Home,Lamp,2,276.45,552.9,2972
+1190,2023-11-11,South,Beauty,Perfume,5,369.62,1848.1,2215
+1191,2023-06-09,North,Home,Blender,3,435.4,1306.2,2091
+1192,2023-04-06,West,Home,Coffee Maker,1,87.1,87.1,2815
+1193,2023-08-21,South,Clothing,T-Shirt,1,173.66,173.66,2556
+1194,2023-06-29,North,Electronics,Laptop,1,465.74,465.74,2355
+1195,2023-04-23,East,Beauty,Perfume,3,378.83,1136.49,2006
+1196,2023-11-14,East,Beauty,Shampoo,5,441.63,2208.15,2825
+1197,2023-02-21,North,Electronics,Laptop,1,24.33,24.33,2534
+1198,2023-09-25,North,Sports,Tennis Racket,2,73.15,146.3,2362
+1199,2023-10-22,West,Sports,Dumbbells,5,374.32,1871.6,2926
+1200,2023-04-23,South,Clothing,Sneakers,2,410.8,821.6,2717
+1201,2023-04-11,West,Beauty,Lipstick,5,258.66,1293.3,2294
+1202,2023-04-23,East,Sports,Tennis Racket,2,150.65,301.3,2045
+1203,2023-03-22,North,Home,Vacuum,3,490.78,1472.34,2016
+1204,2023-07-06,South,Home,Coffee Maker,2,320.66,641.32,2855
+1205,2023-04-23,East,Sports,Tennis Racket,5,392.12,1960.6,2325
+1206,2023-01-02,East,Electronics,Smartwatch,3,382.9,1148.7,2585
+1207,2023-05-10,South,Clothing,Sneakers,1,481.87,481.87,2830
+1208,2023-08-08,East,Home,Lamp,4,319.98,1279.92,2221
+1209,2023-02-23,North,Home,Lamp,5,60.23,301.15,2195
+1210,2023-12-09,North,Beauty,Face Cream,4,347.06,1388.24,2241
+1211,2023-08-12,West,Clothing,Sneakers,4,157.47,629.88,2016
+1212,2023-08-13,West,Beauty,Face Cream,4,43.0,172.0,2905
+1213,2023-05-06,North,Sports,Tennis Racket,1,38.38,38.38,2119
+1214,2023-05-10,South,Electronics,Laptop,3,427.68,1283.04,2269
+1215,2023-02-22,East,Sports,Yoga Mat,5,228.52,1142.6,2762
+1216,2023-06-21,West,Beauty,Lipstick,3,301.25,903.75,2459
+1217,2023-08-06,West,Beauty,Lipstick,5,20.84,104.2,2645
+1218,2023-06-09,East,Beauty,Lipstick,3,133.73,401.19,2982
+1219,2023-07-17,East,Sports,Dumbbells,2,87.88,175.76,2737
+1220,2023-09-04,North,Home,Vacuum,5,472.71,2363.55,2098
+1221,2023-11-20,North,Clothing,Jacket,5,428.56,2142.8,2270
+1222,2023-07-22,South,Beauty,Face Cream,5,349.9,1749.5,2883
+1223,2023-07-03,East,Clothing,Sneakers,2,388.68,777.36,2083
+1224,2023-05-03,North,Beauty,Lipstick,3,143.9,431.7,2848
+1225,2023-09-12,South,Clothing,Jacket,4,25.34,101.36,2988
+1226,2023-10-21,East,Home,Vacuum,5,455.67,2278.35,2868
+1227,2023-10-07,East,Electronics,Smartphone,3,482.62,1447.86,2658
+1228,2023-11-21,East,Electronics,Headphones,1,226.73,226.73,2506
+1229,2023-04-08,North,Clothing,Sneakers,1,167.16,167.16,2933
+1230,2023-07-17,West,Electronics,Laptop,2,114.42,228.84,2831
+1231,2023-08-28,East,Sports,Tennis Racket,1,329.32,329.32,2523
+1232,2023-05-24,East,Clothing,T-Shirt,2,433.54,867.08,2207
+1233,2023-04-07,North,Sports,Football,3,484.41,1453.23,2429
+1234,2023-07-20,North,Sports,Tennis Racket,1,435.63,435.63,2308
+1235,2023-05-04,South,Beauty,Perfume,3,423.94,1271.82,2198
+1236,2023-07-06,North,Clothing,Jacket,3,400.43,1201.29,2939
+1237,2023-11-22,West,Clothing,T-Shirt,5,456.8,2284.0,2377
+1238,2023-12-15,West,Beauty,Face Cream,3,100.87,302.61,2526
+1239,2023-09-16,East,Sports,Tennis Racket,1,10.6,10.6,2454
+1240,2023-05-28,East,Beauty,Shampoo,1,307.58,307.58,2851
+1241,2023-09-09,North,Beauty,Perfume,4,283.62,1134.48,2943
+1242,2023-12-12,East,Clothing,Jeans,1,88.8,88.8,2725
+1243,2023-05-27,South,Electronics,Smartphone,5,141.81,709.05,2343
+1244,2023-05-28,South,Clothing,T-Shirt,3,492.33,1476.99,2720
+1245,2023-12-18,West,Electronics,Smartwatch,5,45.5,227.5,2319
+1246,2023-07-18,East,Beauty,Shampoo,2,245.17,490.34,2606
+1247,2023-11-04,East,Electronics,Smartphone,3,350.54,1051.62,2800
+1248,2023-05-08,North,Home,Coffee Maker,4,392.13,1568.52,2391
+1249,2023-02-08,South,Clothing,Jacket,3,245.45,736.35,2087
+1250,2023-12-04,South,Sports,Football,1,128.6,128.6,2888
+1251,2023-12-26,South,Clothing,Jacket,4,354.21,1416.84,2713
+1252,2023-05-09,South,Electronics,Headphones,2,169.97,339.94,2001
+1253,2023-09-24,West,Home,Lamp,1,53.05,53.05,2972
+1254,2023-05-31,East,Electronics,Smartwatch,1,414.01,414.01,2665
+1255,2023-10-25,West,Sports,Dumbbells,2,488.96,977.92,2089
+1256,2023-04-09,North,Sports,Football,2,402.29,804.58,2993
+1257,2023-09-20,East,Sports,Dumbbells,2,92.07,184.14,2304
+1258,2023-09-09,South,Electronics,Headphones,3,70.87,212.61,2634
+1259,2023-05-24,East,Beauty,Perfume,1,468.74,468.74,2358
+1260,2023-12-12,South,Beauty,Perfume,1,357.44,357.44,2263
+1261,2023-04-22,East,Sports,Tennis Racket,2,316.4,632.8,2083
+1262,2023-03-01,West,Clothing,Sneakers,3,247.36,742.08,2458
+1263,2023-01-02,East,Electronics,Smartwatch,4,280.97,1123.88,2389
+1264,2023-10-31,East,Sports,Dumbbells,2,394.08,788.16,2894
+1265,2023-09-11,East,Electronics,Smartphone,3,29.97,89.91,2699
+1266,2023-05-20,East,Sports,Tennis Racket,2,224.92,449.84,2977
+1267,2023-02-06,West,Sports,Football,4,131.08,524.32,2908
+1268,2023-06-09,East,Electronics,Laptop,1,437.17,437.17,2121
+1269,2023-01-09,West,Home,Blender,3,488.17,1464.51,2355
+1270,2023-08-21,West,Beauty,Perfume,5,99.24,496.2,2630
+1271,2023-04-09,South,Sports,Football,5,332.77,1663.85,2306
+1272,2023-05-27,West,Beauty,Lipstick,4,282.13,1128.52,2913
+1273,2023-10-31,South,Sports,Football,3,121.94,365.82,2351
+1274,2023-07-27,East,Home,Vacuum,1,251.71,251.71,2923
+1275,2023-05-11,North,Sports,Tennis Racket,2,207.6,415.2,2444
+1276,2023-06-01,South,Electronics,Smartphone,5,215.02,1075.1,2206
+1277,2023-02-23,West,Home,Blender,1,421.82,421.82,2816
+1278,2023-04-30,North,Electronics,Smartphone,5,366.31,1831.55,2956
+1279,2023-06-10,South,Sports,Football,4,318.09,1272.36,2731
+1280,2023-04-26,East,Sports,Dumbbells,4,386.18,1544.72,2955
+1281,2023-03-16,West,Sports,Tennis Racket,2,434.85,869.7,2607
+1282,2023-04-23,South,Clothing,Sneakers,1,224.92,224.92,2116
+1283,2023-04-14,South,Sports,Yoga Mat,2,248.47,496.94,2577
+1284,2023-12-06,West,Electronics,Laptop,2,398.55,797.1,2294
+1285,2023-09-11,North,Home,Lamp,2,496.15,992.3,2185
+1286,2023-08-15,West,Home,Lamp,5,113.22,566.1,2236
+1287,2023-04-22,West,Clothing,Sneakers,2,319.46,638.92,2910
+1288,2023-04-09,West,Home,Lamp,1,74.47,74.47,2519
+1289,2023-06-02,South,Sports,Dumbbells,4,455.43,1821.72,2598
+1290,2023-12-15,South,Clothing,Sneakers,2,126.4,252.8,2333
+1291,2023-12-04,East,Sports,Football,2,98.68,197.36,2836
+1292,2023-07-13,West,Sports,Tennis Racket,5,224.21,1121.05,2501
+1293,2023-11-06,North,Clothing,Sneakers,4,208.46,833.84,2013
+1294,2023-06-12,North,Clothing,Jacket,1,334.68,334.68,2742
+1295,2023-07-27,West,Sports,Football,1,201.63,201.63,2027
+1296,2023-06-18,West,Electronics,Smartphone,2,430.41,860.82,2260
+1297,2023-06-10,West,Clothing,T-Shirt,1,389.0,389.0,2951
+1298,2023-03-09,West,Home,Lamp,4,485.21,1940.84,2302
+1299,2023-10-16,West,Electronics,Laptop,3,443.02,1329.06,2629
+1300,2023-10-04,North,Home,Coffee Maker,2,229.9,459.8,2843
+1301,2023-10-31,South,Beauty,Perfume,1,221.13,221.13,2275
+1302,2023-05-15,North,Home,Vacuum,3,474.81,1424.43,2312
+1303,2023-07-14,North,Sports,Football,4,195.89,783.56,2106
+1304,2023-05-08,East,Sports,Yoga Mat,5,184.8,924.0,2203
+1305,2023-02-02,East,Electronics,Headphones,5,393.08,1965.4,2631
+1306,2023-06-25,East,Electronics,Laptop,4,228.72,914.88,2366
+1307,2023-01-22,South,Home,Coffee Maker,4,274.55,1098.2,2915
+1308,2023-08-26,South,Clothing,Sneakers,2,493.48,986.96,2968
+1309,2023-06-07,North,Clothing,Jeans,5,468.94,2344.7,2796
+1310,2023-02-07,South,Beauty,Shampoo,1,69.83,69.83,2197
+1311,2023-08-18,South,Sports,Yoga Mat,5,467.6,2338.0,2836
+1312,2023-12-31,West,Sports,Dumbbells,1,258.55,258.55,2205
+1313,2023-02-20,West,Home,Blender,4,82.69,330.76,2692
+1314,2023-09-21,North,Home,Vacuum,2,482.91,965.82,2810
+1315,2023-10-10,East,Sports,Dumbbells,2,168.33,336.66,2796
+1316,2023-01-27,West,Sports,Dumbbells,1,294.25,294.25,2183
+1317,2023-08-14,West,Home,Vacuum,3,249.53,748.59,2427
+1318,2023-10-04,South,Sports,Football,4,71.61,286.44,2637
+1319,2023-10-13,East,Sports,Dumbbells,5,80.34,401.7,2945
+1320,2023-04-07,West,Home,Blender,2,369.12,738.24,2007
+1321,2023-10-11,North,Home,Blender,2,102.29,204.58,2775
+1322,2023-11-13,East,Beauty,Shampoo,5,227.44,1137.2,2516
+1323,2023-10-31,South,Clothing,Jacket,2,334.2,668.4,2118
+1324,2023-05-27,South,Clothing,Jacket,2,193.41,386.82,2413
+1325,2023-01-04,East,Electronics,Headphones,2,129.63,259.26,2537
+1326,2023-02-04,East,Sports,Football,1,24.89,24.89,2839
+1327,2023-07-11,East,Clothing,T-Shirt,1,347.87,347.87,2800
+1328,2023-02-18,South,Home,Coffee Maker,1,115.68,115.68,2975
+1329,2023-01-17,East,Clothing,Jeans,5,336.82,1684.1,2360
+1330,2023-06-21,South,Beauty,Lipstick,2,180.8,361.6,2961
+1331,2023-08-08,East,Home,Coffee Maker,2,306.43,612.86,2574
+1332,2023-06-07,West,Home,Blender,1,434.55,434.55,2088
+1333,2023-02-15,South,Electronics,Smartphone,5,393.37,1966.85,2588
+1334,2023-01-06,North,Sports,Dumbbells,1,63.46,63.46,2609
+1335,2023-04-09,East,Sports,Football,5,384.94,1924.7,2643
+1336,2023-08-21,West,Beauty,Perfume,3,405.84,1217.52,2593
+1337,2023-02-06,West,Home,Lamp,5,400.93,2004.65,2850
+1338,2023-10-07,South,Home,Blender,5,410.74,2053.7,2343
+1339,2023-12-15,East,Sports,Football,1,170.91,170.91,2064
+1340,2023-10-29,North,Beauty,Face Cream,4,308.82,1235.28,2142
+1341,2023-06-30,West,Sports,Dumbbells,5,196.41,982.05,2604
+1342,2023-04-05,North,Electronics,Smartphone,1,302.28,302.28,2735
+1343,2023-04-09,West,Electronics,Laptop,1,227.77,227.77,2101
+1344,2023-07-07,South,Electronics,Headphones,2,297.66,595.32,2967
+1345,2023-04-26,West,Beauty,Face Cream,2,382.08,764.16,2776
+1346,2023-07-10,West,Sports,Dumbbells,3,275.76,827.28,2327
+1347,2023-09-10,West,Beauty,Face Cream,2,244.8,489.6,2628
+1348,2023-06-10,West,Electronics,Smartwatch,5,177.21,886.05,2011
+1349,2023-09-13,East,Home,Blender,5,205.42,1027.1,2292
+1350,2023-11-19,West,Clothing,Sneakers,4,243.58,974.32,2042
+1351,2023-05-08,North,Clothing,Jacket,2,360.59,721.18,2426
+1352,2023-01-18,North,Home,Lamp,5,412.97,2064.85,2618
+1353,2023-10-08,South,Sports,Dumbbells,5,450.03,2250.15,2792
+1354,2023-08-11,North,Electronics,Smartwatch,4,464.25,1857.0,2782
+1355,2023-02-23,North,Clothing,T-Shirt,4,467.87,1871.48,2469
+1356,2023-02-27,South,Home,Vacuum,3,59.7,179.1,2892
+1357,2023-11-19,North,Beauty,Face Cream,4,135.82,543.28,2563
+1358,2023-12-26,South,Beauty,Face Cream,3,465.51,1396.53,2155
+1359,2023-06-23,South,Clothing,Jacket,3,294.66,883.98,2105
+1360,2023-10-07,East,Beauty,Perfume,4,361.64,1446.56,2001
+1361,2023-04-24,East,Clothing,Jeans,1,488.6,488.6,2089
+1362,2023-10-15,North,Clothing,T-Shirt,1,266.02,266.02,2262
+1363,2023-12-08,East,Clothing,T-Shirt,4,98.9,395.6,2908
+1364,2023-05-31,North,Clothing,Jacket,1,287.98,287.98,2297
+1365,2023-05-07,North,Clothing,Jacket,4,218.02,872.08,2885
+1366,2023-06-04,North,Clothing,Sneakers,1,193.02,193.02,2684
+1367,2023-09-30,West,Electronics,Smartwatch,2,65.03,130.06,2140
+1368,2023-04-14,West,Home,Blender,5,443.26,2216.3,2904
+1369,2023-10-26,North,Beauty,Face Cream,2,113.9,227.8,2009
+1370,2023-09-03,West,Beauty,Lipstick,2,186.78,373.56,2681
+1371,2023-06-25,West,Electronics,Headphones,1,126.07,126.07,2292
+1372,2023-02-08,North,Sports,Tennis Racket,4,144.65,578.6,2530
+1373,2023-06-19,North,Sports,Tennis Racket,4,217.63,870.52,2201
+1374,2023-09-04,South,Electronics,Laptop,1,56.81,56.81,2675
+1375,2023-01-26,East,Electronics,Smartphone,2,231.37,462.74,2241
+1376,2023-12-21,West,Beauty,Lipstick,5,92.33,461.65,2482
+1377,2023-11-02,West,Beauty,Lipstick,4,432.77,1731.08,2630
+1378,2023-01-13,North,Beauty,Shampoo,5,56.9,284.5,2431
+1379,2023-11-12,West,Electronics,Smartphone,5,324.57,1622.85,2987
+1380,2023-11-09,West,Sports,Yoga Mat,3,123.65,370.95,2589
+1381,2023-02-05,West,Home,Coffee Maker,5,301.29,1506.45,2253
+1382,2023-06-22,East,Sports,Football,1,494.01,494.01,2802
+1383,2023-01-20,East,Sports,Dumbbells,5,341.16,1705.8,2553
+1384,2023-11-17,West,Home,Vacuum,5,361.62,1808.1,2752
+1385,2023-09-21,North,Electronics,Headphones,3,495.72,1487.16,2699
+1386,2023-05-22,North,Electronics,Smartwatch,3,305.58,916.74,2101
+1387,2023-05-23,North,Home,Vacuum,2,453.71,907.42,2620
+1388,2023-04-02,North,Beauty,Lipstick,4,51.97,207.88,2352
+1389,2023-12-20,West,Sports,Dumbbells,4,104.01,416.04,2647
+1390,2023-11-18,East,Electronics,Laptop,1,121.06,121.06,2424
+1391,2023-10-15,South,Home,Blender,4,226.78,907.12,2827
+1392,2023-08-03,South,Clothing,Sneakers,2,338.11,676.22,2427
+1393,2023-12-08,East,Electronics,Laptop,3,323.68,971.04,2775
+1394,2023-02-20,South,Electronics,Laptop,2,343.26,686.52,2811
+1395,2023-06-02,East,Sports,Football,5,233.86,1169.3,2341
+1396,2023-07-05,East,Electronics,Smartphone,2,497.13,994.26,2769
+1397,2023-03-04,East,Home,Lamp,1,497.79,497.79,2470
+1398,2023-07-09,South,Electronics,Smartphone,4,39.47,157.88,2811
+1399,2023-05-05,North,Beauty,Shampoo,2,479.24,958.48,2844
+1400,2023-05-30,North,Clothing,T-Shirt,5,348.1,1740.5,2310
+1401,2023-11-10,West,Beauty,Face Cream,2,57.37,114.74,2632
+1402,2023-02-27,East,Sports,Tennis Racket,4,180.31,721.24,2907
+1403,2023-12-08,East,Clothing,Jacket,4,242.69,970.76,2541
+1404,2023-11-01,North,Home,Blender,5,68.72,343.6,2626
+1405,2023-06-29,North,Clothing,Jeans,5,371.22,1856.1,2247
+1406,2023-06-19,West,Electronics,Laptop,4,129.39,517.56,2285
+1407,2023-11-22,West,Sports,Tennis Racket,5,55.54,277.7,2405
+1408,2023-09-28,South,Sports,Dumbbells,2,396.07,792.14,2799
+1409,2023-02-23,East,Beauty,Perfume,1,308.16,308.16,2459
+1410,2023-04-11,East,Sports,Football,4,357.28,1429.12,2653
+1411,2023-09-21,East,Beauty,Shampoo,4,158.53,634.12,2113
+1412,2023-02-22,West,Electronics,Smartphone,5,186.47,932.35,2340
+1413,2023-03-01,North,Beauty,Perfume,2,469.11,938.22,2968
+1414,2023-04-18,South,Clothing,Jacket,1,159.71,159.71,2179
+1415,2023-01-05,East,Clothing,Jacket,2,304.29,608.58,2310
+1416,2023-04-13,North,Home,Blender,3,395.28,1185.84,2142
+1417,2023-07-15,South,Sports,Tennis Racket,4,427.2,1708.8,2489
+1418,2023-09-19,South,Clothing,Sneakers,4,465.99,1863.96,2041
+1419,2023-12-31,North,Beauty,Lipstick,2,317.7,635.4,2157
+1420,2023-12-16,West,Sports,Football,2,435.35,870.7,2133
+1421,2023-02-16,North,Electronics,Smartwatch,3,397.11,1191.33,2947
+1422,2023-12-21,West,Home,Coffee Maker,1,168.04,168.04,2674
+1423,2023-11-07,North,Sports,Dumbbells,2,85.36,170.72,2930
+1424,2023-11-04,East,Sports,Football,2,479.09,958.18,2977
+1425,2023-05-24,East,Clothing,Sneakers,2,413.02,826.04,2792
+1426,2023-09-26,North,Electronics,Smartwatch,5,432.39,2161.95,2163
+1427,2023-05-04,West,Clothing,Sneakers,1,307.06,307.06,2821
+1428,2023-04-16,West,Beauty,Perfume,5,165.59,827.95,2482
+1429,2023-06-07,South,Home,Lamp,1,414.35,414.35,2652
+1430,2023-05-27,North,Home,Vacuum,5,69.66,348.3,2916
+1431,2023-05-25,South,Beauty,Perfume,2,257.99,515.98,2078
+1432,2023-04-30,South,Home,Lamp,4,49.18,196.72,2011
+1433,2023-11-15,South,Clothing,T-Shirt,4,162.79,651.16,2845
+1434,2023-10-02,South,Home,Vacuum,4,225.36,901.44,2827
+1435,2023-04-02,North,Beauty,Face Cream,5,18.67,93.35,2129
+1436,2023-02-27,West,Clothing,Sneakers,4,188.75,755.0,2286
+1437,2023-12-12,East,Beauty,Shampoo,3,286.58,859.74,2929
+1438,2023-08-17,West,Home,Vacuum,2,113.76,227.52,2381
+1439,2023-04-27,West,Electronics,Smartwatch,3,379.58,1138.74,2926
+1440,2023-11-14,North,Home,Lamp,1,220.87,220.87,2904
+1441,2023-10-06,East,Home,Blender,3,46.57,139.71,2155
+1442,2023-05-07,North,Sports,Tennis Racket,3,97.11,291.33,2399
+1443,2023-05-09,East,Electronics,Laptop,4,312.85,1251.4,2771
+1444,2023-02-27,West,Electronics,Headphones,1,124.0,124.0,2379
+1445,2023-05-02,West,Sports,Football,4,95.14,380.56,2419
+1446,2023-01-01,East,Beauty,Face Cream,4,425.53,1702.12,2689
+1447,2023-08-27,South,Beauty,Shampoo,5,444.44,2222.2,2573
+1448,2023-10-17,North,Electronics,Smartwatch,5,183.58,917.9,2154
+1449,2023-04-06,South,Home,Blender,4,246.0,984.0,2454
+1450,2023-05-06,West,Electronics,Smartphone,5,199.67,998.35,2644
+1451,2023-04-28,East,Sports,Yoga Mat,2,75.56,151.12,2404
+1452,2023-02-17,West,Home,Lamp,5,382.54,1912.7,2825
+1453,2023-03-30,North,Sports,Dumbbells,5,115.45,577.25,2212
+1454,2023-08-25,East,Home,Blender,2,128.19,256.38,2212
+1455,2023-09-29,East,Electronics,Smartwatch,5,402.75,2013.75,2172
+1456,2023-07-08,East,Home,Vacuum,4,191.99,767.96,2496
+1457,2023-07-11,East,Electronics,Smartphone,4,326.58,1306.32,2916
+1458,2023-03-10,South,Home,Coffee Maker,4,140.35,561.4,2628
+1459,2023-10-05,East,Beauty,Perfume,2,72.33,144.66,2545
+1460,2023-12-15,East,Beauty,Shampoo,4,129.3,517.2,2593
+1461,2023-09-04,West,Clothing,T-Shirt,3,194.19,582.57,2435
+1462,2023-03-17,North,Beauty,Lipstick,5,235.13,1175.65,2020
+1463,2023-06-03,South,Home,Lamp,2,447.12,894.24,2104
+1464,2023-05-24,West,Clothing,Jacket,1,332.76,332.76,2424
+1465,2023-03-27,South,Clothing,Jeans,1,406.35,406.35,2559
+1466,2023-07-04,East,Clothing,T-Shirt,5,146.89,734.45,2241
+1467,2023-10-12,East,Electronics,Headphones,2,134.0,268.0,2231
+1468,2023-08-08,West,Beauty,Face Cream,5,414.31,2071.55,2758
+1469,2023-03-10,South,Clothing,Jeans,2,199.31,398.62,2725
+1470,2023-02-16,West,Beauty,Face Cream,1,310.83,310.83,2955
+1471,2023-04-04,East,Electronics,Smartwatch,5,83.58,417.9,2415
+1472,2023-08-26,East,Clothing,Sneakers,4,260.99,1043.96,2100
+1473,2023-07-23,South,Sports,Yoga Mat,5,28.63,143.15,2086
+1474,2023-08-06,South,Home,Coffee Maker,3,332.93,998.79,2434
+1475,2023-12-07,West,Home,Coffee Maker,3,15.93,47.79,2644
+1476,2023-02-08,West,Home,Coffee Maker,4,371.38,1485.52,2825
+1477,2023-04-10,South,Clothing,Jeans,4,181.35,725.4,2398
+1478,2023-10-16,West,Home,Blender,3,334.07,1002.21,2539
+1479,2023-09-11,North,Home,Blender,3,95.31,285.93,2260
+1480,2023-08-10,South,Home,Blender,5,333.55,1667.75,2351
+1481,2023-12-23,South,Home,Coffee Maker,2,20.26,40.52,2991
+1482,2023-01-23,South,Sports,Football,4,450.46,1801.84,2647
+1483,2023-09-07,North,Sports,Dumbbells,1,488.24,488.24,2462
+1484,2023-01-10,West,Sports,Football,2,15.11,30.22,2803
+1485,2023-09-03,South,Beauty,Lipstick,4,389.57,1558.28,2168
+1486,2023-11-21,East,Sports,Football,1,269.85,269.85,2189
+1487,2023-04-10,East,Clothing,T-Shirt,2,167.89,335.78,2675
+1488,2023-10-17,South,Electronics,Laptop,4,242.42,969.68,2769
+1489,2023-06-29,East,Clothing,T-Shirt,5,295.39,1476.95,2350
+1490,2023-08-11,West,Sports,Yoga Mat,4,86.75,347.0,2521
+1491,2023-09-07,North,Sports,Football,1,464.76,464.76,2182
+1492,2023-05-27,South,Electronics,Laptop,1,192.36,192.36,2826
+1493,2023-04-06,North,Clothing,Sneakers,4,200.44,801.76,2625
+1494,2023-09-14,East,Home,Vacuum,4,127.94,511.76,2724
+1495,2023-11-21,South,Electronics,Headphones,4,106.76,427.04,2685
+1496,2023-01-04,North,Sports,Tennis Racket,1,326.45,326.45,2994
+1497,2023-01-16,North,Electronics,Smartwatch,2,409.81,819.62,2630
+1498,2023-10-07,South,Beauty,Face Cream,1,136.63,136.63,2942
+1499,2023-12-02,North,Home,Coffee Maker,2,321.67,643.34,2660
+1500,2023-09-04,South,Beauty,Lipstick,4,36.39,145.56,2255
+1501,2023-09-15,South,Beauty,Shampoo,3,141.97,425.91,2859
+1502,2023-06-09,North,Electronics,Laptop,5,366.69,1833.45,2769
+1503,2023-12-06,West,Beauty,Perfume,5,345.8,1729.0,2435
+1504,2023-06-01,West,Sports,Football,3,482.91,1448.73,2462
+1505,2023-06-27,North,Home,Lamp,3,83.83,251.49,2043
+1506,2023-06-12,East,Home,Blender,5,212.57,1062.85,2420
+1507,2023-02-02,East,Clothing,T-Shirt,5,374.28,1871.4,2514
+1508,2023-06-28,East,Clothing,T-Shirt,3,84.27,252.81,2029
+1509,2023-04-11,South,Beauty,Lipstick,4,321.78,1287.12,2127
+1510,2023-09-25,South,Sports,Tennis Racket,5,88.44,442.2,2361
+1511,2023-11-19,West,Clothing,T-Shirt,2,14.57,29.14,2128
+1512,2023-03-06,South,Electronics,Laptop,4,365.97,1463.88,2448
+1513,2023-06-17,North,Electronics,Smartphone,4,58.6,234.4,2223
+1514,2023-11-26,West,Home,Lamp,2,332.2,664.4,2472
+1515,2023-02-12,East,Beauty,Shampoo,2,373.75,747.5,2301
+1516,2023-02-13,East,Electronics,Smartphone,3,102.13,306.39,2936
+1517,2023-10-12,East,Home,Blender,5,273.96,1369.8,2931
+1518,2023-01-12,East,Home,Blender,2,382.89,765.78,2565
+1519,2023-04-05,West,Sports,Tennis Racket,4,375.41,1501.64,2013
+1520,2023-10-29,South,Sports,Dumbbells,1,479.46,479.46,2376
+1521,2023-09-10,East,Sports,Tennis Racket,4,170.2,680.8,2754
+1522,2023-08-30,North,Beauty,Lipstick,3,498.2,1494.6,2131
+1523,2023-02-04,West,Sports,Football,5,325.25,1626.25,2905
+1524,2023-08-03,East,Beauty,Face Cream,3,77.53,232.59,2741
+1525,2023-12-03,North,Home,Blender,5,10.92,54.6,2870
+1526,2023-03-31,East,Home,Lamp,5,24.24,121.2,2941
+1527,2023-09-21,South,Sports,Tennis Racket,4,98.85,395.4,2940
+1528,2023-04-03,West,Sports,Dumbbells,4,207.14,828.56,2582
+1529,2023-03-31,West,Electronics,Laptop,4,259.95,1039.8,2514
+1530,2023-04-25,North,Home,Blender,5,294.19,1470.95,2054
+1531,2023-04-15,South,Sports,Dumbbells,4,284.72,1138.88,2765
+1532,2023-07-15,West,Electronics,Smartphone,2,303.69,607.38,2914
+1533,2023-11-10,North,Electronics,Smartphone,4,414.27,1657.08,2816
+1534,2023-04-24,East,Clothing,Jacket,3,38.69,116.07,2108
+1535,2023-03-16,South,Sports,Football,4,394.6,1578.4,2997
+1536,2023-08-05,East,Sports,Dumbbells,5,396.42,1982.1,2703
+1537,2023-10-04,South,Sports,Football,3,225.7,677.1,2739
+1538,2023-09-06,West,Beauty,Lipstick,1,222.67,222.67,2145
+1539,2023-06-13,South,Home,Lamp,4,40.65,162.6,2475
+1540,2023-12-23,South,Electronics,Headphones,3,385.63,1156.89,2824
+1541,2023-07-11,North,Sports,Tennis Racket,4,156.73,626.92,2160
+1542,2023-08-15,West,Home,Lamp,1,322.4,322.4,2659
+1543,2023-06-26,West,Clothing,Jacket,3,346.1,1038.3,2558
+1544,2023-04-09,South,Clothing,T-Shirt,4,198.08,792.32,2136
+1545,2023-02-05,South,Electronics,Smartwatch,2,298.01,596.02,2504
+1546,2023-04-06,East,Sports,Football,4,187.5,750.0,2049
+1547,2023-06-01,East,Home,Blender,3,22.84,68.52,2624
+1548,2023-05-31,South,Home,Vacuum,5,351.86,1759.3,2876
+1549,2023-07-09,North,Home,Vacuum,3,470.93,1412.79,2425
+1550,2023-08-12,South,Clothing,Jeans,3,220.53,661.59,2580
+1551,2023-02-06,East,Sports,Football,5,236.25,1181.25,2979
+1552,2023-09-25,West,Beauty,Lipstick,1,223.24,223.24,2703
+1553,2023-07-02,North,Beauty,Face Cream,5,355.95,1779.75,2601
+1554,2023-01-13,West,Electronics,Laptop,4,34.42,137.68,2294
+1555,2023-10-06,West,Sports,Tennis Racket,2,455.6,911.2,2791
+1556,2023-08-05,South,Beauty,Perfume,1,13.44,13.44,2808
+1557,2023-12-21,West,Home,Blender,4,74.36,297.44,2568
+1558,2023-12-27,South,Sports,Dumbbells,4,331.91,1327.64,2547
+1559,2023-10-13,South,Beauty,Face Cream,5,43.79,218.95,2875
+1560,2023-09-30,North,Sports,Football,2,148.27,296.54,2219
+1561,2023-03-03,East,Beauty,Face Cream,3,145.05,435.15,2269
+1562,2023-03-25,East,Clothing,Jeans,2,143.26,286.52,2181
+1563,2023-08-05,East,Clothing,Jacket,2,423.95,847.9,2581
+1564,2023-12-08,South,Electronics,Laptop,4,86.63,346.52,2227
+1565,2023-07-06,South,Beauty,Lipstick,3,40.7,122.1,2249
+1566,2023-01-19,South,Home,Blender,3,78.23,234.69,2195
+1567,2023-06-26,South,Beauty,Face Cream,2,211.44,422.88,2518
+1568,2023-04-10,North,Beauty,Lipstick,2,368.9,737.8,2202
+1569,2023-08-21,North,Electronics,Headphones,4,72.71,290.84,2943
+1570,2023-03-17,South,Beauty,Lipstick,5,35.61,178.05,2491
+1571,2023-09-22,North,Beauty,Shampoo,1,252.3,252.3,2020
+1572,2023-10-11,East,Sports,Dumbbells,2,81.03,162.06,2598
+1573,2023-07-25,West,Sports,Yoga Mat,2,103.68,207.36,2304
+1574,2023-08-11,North,Home,Coffee Maker,3,161.26,483.78,2852
+1575,2023-02-21,West,Electronics,Smartphone,4,181.26,725.04,2424
+1576,2023-12-05,West,Sports,Tennis Racket,1,84.11,84.11,2707
+1577,2023-05-24,South,Clothing,Jacket,2,53.53,107.06,2597
+1578,2023-03-10,East,Home,Lamp,1,266.46,266.46,2572
+1579,2023-04-09,East,Sports,Yoga Mat,5,431.47,2157.35,2953
+1580,2023-01-25,East,Beauty,Perfume,3,43.16,129.48,2597
+1581,2023-02-22,North,Clothing,Sneakers,1,276.33,276.33,2965
+1582,2023-05-31,South,Home,Coffee Maker,2,247.5,495.0,2852
+1583,2023-05-24,North,Clothing,T-Shirt,5,473.39,2366.95,2111
+1584,2023-02-26,West,Home,Coffee Maker,1,337.82,337.82,2097
+1585,2023-02-08,East,Clothing,Jeans,3,328.98,986.94,2085
+1586,2023-04-19,South,Beauty,Lipstick,4,40.51,162.04,2935
+1587,2023-06-30,West,Clothing,Sneakers,4,184.43,737.72,2610
+1588,2023-02-11,West,Sports,Dumbbells,3,395.28,1185.84,2959
+1589,2023-07-05,West,Electronics,Headphones,5,90.71,453.55,2382
+1590,2023-08-11,South,Beauty,Shampoo,4,380.81,1523.24,2213
+1591,2023-05-02,North,Clothing,Jacket,5,333.22,1666.1,2627
+1592,2023-05-13,West,Electronics,Laptop,4,135.19,540.76,2380
+1593,2023-06-12,East,Beauty,Shampoo,1,284.49,284.49,2795
+1594,2023-08-03,North,Beauty,Perfume,2,283.41,566.82,2065
+1595,2023-08-09,East,Sports,Yoga Mat,1,56.13,56.13,2898
+1596,2023-08-23,East,Home,Coffee Maker,4,273.96,1095.84,2226
+1597,2023-11-27,North,Electronics,Smartwatch,4,231.33,925.32,2378
+1598,2023-05-26,East,Beauty,Face Cream,2,55.77,111.54,2708
+1599,2023-08-27,North,Beauty,Lipstick,3,105.85,317.55,2267
+1600,2023-03-17,East,Sports,Tennis Racket,2,56.08,112.16,2507
+1601,2023-01-09,South,Beauty,Perfume,4,381.17,1524.68,2484
+1602,2023-03-15,East,Electronics,Smartwatch,5,163.05,815.25,2904
+1603,2023-09-10,South,Home,Lamp,2,87.4,174.8,2467
+1604,2023-08-18,North,Clothing,Sneakers,4,91.36,365.44,2847
+1605,2023-01-07,South,Electronics,Headphones,3,187.92,563.76,2282
+1606,2023-06-23,West,Home,Coffee Maker,2,92.74,185.48,2485
+1607,2023-05-21,East,Clothing,Jeans,1,303.08,303.08,2519
+1608,2023-06-17,South,Beauty,Lipstick,5,368.99,1844.95,2687
+1609,2023-06-19,East,Sports,Dumbbells,3,163.45,490.35,2989
+1610,2023-10-10,East,Beauty,Shampoo,3,442.38,1327.14,2523
+1611,2023-05-02,East,Sports,Football,3,257.55,772.65,2015
+1612,2023-07-13,West,Home,Blender,1,214.7,214.7,2886
+1613,2023-01-05,North,Beauty,Lipstick,5,337.28,1686.4,2268
+1614,2023-01-29,East,Beauty,Shampoo,2,91.32,182.64,2101
+1615,2023-06-14,North,Beauty,Face Cream,2,219.47,438.94,2246
+1616,2023-12-05,South,Beauty,Shampoo,3,346.56,1039.68,2130
+1617,2023-05-16,South,Beauty,Shampoo,1,24.39,24.39,2915
+1618,2023-12-31,North,Clothing,T-Shirt,2,112.78,225.56,2644
+1619,2023-11-17,West,Clothing,T-Shirt,3,101.83,305.49,2476
+1620,2023-12-08,South,Home,Coffee Maker,1,411.34,411.34,2433
+1621,2023-05-25,West,Sports,Yoga Mat,3,382.2,1146.6,2376
+1622,2023-11-23,North,Beauty,Shampoo,3,451.64,1354.92,2363
+1623,2023-08-05,East,Clothing,Jeans,4,163.89,655.56,2727
+1624,2023-10-28,East,Sports,Tennis Racket,2,411.44,822.88,2587
+1625,2023-05-12,East,Clothing,Sneakers,4,267.46,1069.84,2276
+1626,2023-10-19,East,Beauty,Lipstick,4,414.73,1658.92,2189
+1627,2023-03-11,South,Beauty,Shampoo,1,127.54,127.54,2691
+1628,2023-09-09,East,Clothing,Jacket,2,180.49,360.98,2942
+1629,2023-10-02,East,Clothing,Jacket,2,376.92,753.84,2952
+1630,2023-12-30,East,Clothing,Sneakers,1,422.31,422.31,2650
+1631,2023-07-01,East,Sports,Dumbbells,3,320.73,962.19,2723
+1632,2023-06-16,West,Home,Blender,5,341.33,1706.65,2065
+1633,2023-04-01,South,Sports,Dumbbells,3,346.3,1038.9,2155
+1634,2023-07-21,East,Home,Blender,1,331.09,331.09,2000
+1635,2023-12-12,West,Electronics,Laptop,3,350.13,1050.39,2920
+1636,2023-01-19,South,Home,Coffee Maker,5,26.26,131.3,2628
+1637,2023-02-08,East,Clothing,Jacket,5,330.05,1650.25,2653
+1638,2023-05-06,South,Clothing,T-Shirt,4,436.89,1747.56,2550
+1639,2023-06-22,South,Clothing,T-Shirt,1,396.34,396.34,2844
+1640,2023-05-21,North,Clothing,T-Shirt,2,328.88,657.76,2645
+1641,2023-08-30,West,Sports,Dumbbells,3,10.09,30.27,2442
+1642,2023-08-08,North,Electronics,Smartphone,3,200.98,602.94,2557
+1643,2023-05-06,West,Beauty,Face Cream,4,196.99,787.96,2701
+1644,2023-02-27,South,Sports,Tennis Racket,3,212.25,636.75,2845
+1645,2023-05-28,East,Home,Lamp,3,217.05,651.15,2280
+1646,2023-11-13,South,Electronics,Headphones,2,483.46,966.92,2661
+1647,2023-12-27,South,Beauty,Perfume,1,153.19,153.19,2946
+1648,2023-01-01,North,Sports,Yoga Mat,3,379.44,1138.32,2712
+1649,2023-12-14,South,Sports,Tennis Racket,4,18.82,75.28,2326
+1650,2023-07-09,North,Home,Blender,1,159.33,159.33,2374
+1651,2023-07-10,East,Home,Blender,1,147.95,147.95,2942
+1652,2023-11-08,West,Home,Coffee Maker,4,65.16,260.64,2933
+1653,2023-04-27,East,Clothing,Sneakers,5,274.94,1374.7,2935
+1654,2023-05-14,East,Clothing,T-Shirt,1,128.53,128.53,2319
+1655,2023-02-27,East,Clothing,Sneakers,1,239.7,239.7,2088
+1656,2023-02-13,East,Clothing,T-Shirt,3,46.38,139.14,2954
+1657,2023-06-22,South,Home,Vacuum,1,33.59,33.59,2067
+1658,2023-06-09,West,Beauty,Shampoo,4,427.61,1710.44,2872
+1659,2023-06-22,North,Beauty,Lipstick,5,300.68,1503.4,2936
+1660,2023-11-13,South,Sports,Football,5,420.69,2103.45,2431
+1661,2023-10-30,East,Clothing,Sneakers,4,295.58,1182.32,2575
+1662,2023-05-29,East,Clothing,T-Shirt,2,290.94,581.88,2660
+1663,2023-03-21,West,Sports,Yoga Mat,5,133.63,668.15,2868
+1664,2023-08-01,East,Home,Lamp,3,249.3,747.9,2200
+1665,2023-07-22,East,Beauty,Perfume,5,26.0,130.0,2034
+1666,2023-09-09,North,Home,Vacuum,1,41.7,41.7,2479
+1667,2023-08-17,East,Electronics,Smartwatch,1,22.32,22.32,2342
+1668,2023-06-13,East,Clothing,Sneakers,4,456.23,1824.92,2173
+1669,2023-08-15,East,Electronics,Laptop,1,177.0,177.0,2819
+1670,2023-05-27,South,Beauty,Face Cream,5,93.59,467.95,2532
+1671,2023-01-20,South,Clothing,Sneakers,3,228.17,684.51,2504
+1672,2023-02-16,West,Sports,Dumbbells,5,323.41,1617.05,2822
+1673,2023-08-21,South,Beauty,Shampoo,4,61.07,244.28,2405
+1674,2023-11-01,West,Clothing,T-Shirt,4,248.96,995.84,2853
+1675,2023-01-14,North,Beauty,Lipstick,4,475.76,1903.04,2161
+1676,2023-05-23,North,Beauty,Perfume,3,374.36,1123.08,2768
+1677,2023-01-01,South,Beauty,Face Cream,1,11.43,11.43,2572
+1678,2023-02-23,West,Clothing,Jacket,4,306.0,1224.0,2282
+1679,2023-09-16,West,Electronics,Smartphone,3,145.64,436.92,2448
+1680,2023-05-24,North,Electronics,Smartwatch,1,172.36,172.36,2752
+1681,2023-01-12,West,Sports,Yoga Mat,3,106.09,318.27,2290
+1682,2023-11-26,West,Sports,Football,5,242.4,1212.0,2688
+1683,2023-08-12,West,Home,Blender,5,273.13,1365.65,2048
+1684,2023-09-29,South,Home,Blender,1,117.34,117.34,2554
+1685,2023-12-24,North,Beauty,Perfume,4,62.93,251.72,2601
+1686,2023-06-05,North,Sports,Dumbbells,5,224.88,1124.4,2703
+1687,2023-01-08,North,Beauty,Perfume,2,153.81,307.62,2381
+1688,2023-05-02,East,Sports,Football,1,204.54,204.54,2548
+1689,2023-12-14,South,Sports,Yoga Mat,1,312.36,312.36,2855
+1690,2023-06-13,West,Sports,Dumbbells,5,179.16,895.8,2934
+1691,2023-03-31,West,Sports,Tennis Racket,1,24.54,24.54,2703
+1692,2023-05-16,East,Electronics,Smartphone,3,31.98,95.94,2906
+1693,2023-07-05,West,Electronics,Smartphone,5,465.42,2327.1,2556
+1694,2023-11-12,South,Beauty,Face Cream,1,201.04,201.04,2018
+1695,2023-06-27,East,Electronics,Headphones,4,442.31,1769.24,2956
+1696,2023-01-28,West,Sports,Tennis Racket,5,136.5,682.5,2444
+1697,2023-08-08,West,Clothing,Jeans,1,413.66,413.66,2102
+1698,2023-12-23,East,Home,Vacuum,4,412.39,1649.56,2519
+1699,2023-02-10,North,Clothing,T-Shirt,1,321.84,321.84,2342
+1700,2023-08-16,South,Sports,Football,5,416.5,2082.5,2688
+1701,2023-07-11,North,Clothing,T-Shirt,4,346.43,1385.72,2961
+1702,2023-05-25,West,Beauty,Perfume,4,198.08,792.32,2638
+1703,2023-07-20,South,Beauty,Perfume,4,190.84,763.36,2658
+1704,2023-07-31,West,Electronics,Smartwatch,4,279.3,1117.2,2112
+1705,2023-08-08,North,Clothing,Jeans,1,208.08,208.08,2754
+1706,2023-08-28,South,Clothing,Jacket,1,471.45,471.45,2958
+1707,2023-02-15,East,Beauty,Lipstick,5,342.55,1712.75,2449
+1708,2023-02-04,South,Clothing,Jacket,3,300.89,902.67,2265
+1709,2023-09-10,West,Beauty,Face Cream,2,78.05,156.1,2712
+1710,2023-03-23,North,Home,Lamp,1,85.62,85.62,2770
+1711,2023-09-13,West,Beauty,Face Cream,4,322.56,1290.24,2628
+1712,2023-07-16,North,Beauty,Shampoo,2,269.7,539.4,2386
+1713,2023-10-30,East,Home,Coffee Maker,2,15.74,31.48,2267
+1714,2023-01-10,South,Sports,Tennis Racket,3,229.94,689.82,2310
+1715,2023-11-08,South,Home,Coffee Maker,5,205.69,1028.45,2356
+1716,2023-10-13,South,Beauty,Shampoo,5,405.93,2029.65,2126
+1717,2023-08-30,South,Clothing,Jacket,1,367.3,367.3,2504
+1718,2023-09-08,West,Sports,Football,4,199.82,799.28,2106
+1719,2023-12-31,West,Sports,Yoga Mat,2,207.91,415.82,2428
+1720,2023-01-05,South,Clothing,Jacket,1,160.09,160.09,2633
+1721,2023-04-29,West,Home,Blender,4,120.88,483.52,2799
+1722,2023-10-16,South,Home,Blender,3,230.56,691.68,2171
+1723,2023-03-06,West,Electronics,Laptop,1,221.18,221.18,2359
+1724,2023-05-26,North,Beauty,Perfume,3,295.28,885.84,2824
+1725,2023-08-12,West,Clothing,Jeans,4,202.56,810.24,2919
+1726,2023-08-27,East,Clothing,Jacket,2,91.76,183.52,2932
+1727,2023-06-26,South,Electronics,Smartphone,4,31.94,127.76,2832
+1728,2023-09-24,South,Electronics,Smartwatch,1,473.86,473.86,2786
+1729,2023-12-07,West,Beauty,Face Cream,5,263.45,1317.25,2913
+1730,2023-10-09,East,Clothing,Jacket,4,13.29,53.16,2478
+1731,2023-03-04,East,Sports,Tennis Racket,3,210.72,632.16,2816
+1732,2023-08-05,East,Home,Lamp,1,341.79,341.79,2324
+1733,2023-12-08,West,Beauty,Shampoo,2,422.44,844.88,2439
+1734,2023-11-11,East,Electronics,Smartwatch,4,284.25,1137.0,2030
+1735,2023-10-10,East,Clothing,Jacket,4,92.01,368.04,2433
+1736,2023-06-26,South,Sports,Football,5,121.96,609.8,2343
+1737,2023-04-08,East,Clothing,T-Shirt,3,270.64,811.92,2556
+1738,2023-04-15,East,Beauty,Shampoo,4,58.66,234.64,2429
+1739,2023-04-09,East,Clothing,Jeans,3,200.11,600.33,2233
+1740,2023-11-07,South,Clothing,Sneakers,3,21.44,64.32,2826
+1741,2023-01-06,East,Sports,Dumbbells,5,234.68,1173.4,2541
+1742,2023-07-16,West,Sports,Tennis Racket,2,451.04,902.08,2124
+1743,2023-12-17,South,Clothing,Jacket,5,478.4,2392.0,2868
+1744,2023-05-13,South,Clothing,Sneakers,3,445.32,1335.96,2707
+1745,2023-12-24,North,Beauty,Perfume,2,415.09,830.18,2368
+1746,2023-09-16,North,Electronics,Headphones,5,151.32,756.6,2430
+1747,2023-01-23,South,Sports,Yoga Mat,4,25.16,100.64,2735
+1748,2023-02-22,North,Electronics,Smartphone,4,490.25,1961.0,2488
+1749,2023-06-14,East,Clothing,Sneakers,1,270.81,270.81,2364
+1750,2023-07-21,West,Electronics,Smartwatch,5,418.49,2092.45,2946
+1751,2023-03-24,West,Electronics,Headphones,3,158.14,474.42,2415
+1752,2023-05-25,East,Electronics,Headphones,5,105.37,526.85,2496
+1753,2023-03-26,North,Beauty,Lipstick,5,177.8,889.0,2532
+1754,2023-03-19,South,Beauty,Shampoo,4,417.04,1668.16,2835
+1755,2023-01-01,South,Electronics,Headphones,3,90.97,272.91,2958
+1756,2023-02-20,East,Clothing,Jeans,5,227.58,1137.9,2110
+1757,2023-06-22,West,Home,Lamp,2,249.56,499.12,2434
+1758,2023-07-24,West,Electronics,Laptop,5,496.99,2484.95,2763
+1759,2023-09-17,South,Sports,Yoga Mat,2,315.47,630.94,2760
+1760,2023-10-15,North,Home,Blender,2,236.11,472.22,2998
+1761,2023-02-03,West,Electronics,Smartwatch,5,82.51,412.55,2516
+1762,2023-12-14,North,Sports,Tennis Racket,1,358.33,358.33,2885
+1763,2023-04-05,North,Electronics,Smartphone,3,74.86,224.58,2090
+1764,2023-03-13,East,Sports,Tennis Racket,5,303.57,1517.85,2821
+1765,2023-02-08,North,Beauty,Perfume,5,234.65,1173.25,2245
+1766,2023-06-03,West,Clothing,Jeans,5,375.47,1877.35,2486
+1767,2023-09-07,North,Home,Blender,4,38.29,153.16,2183
+1768,2023-06-11,South,Home,Blender,4,238.72,954.88,2523
+1769,2023-04-28,South,Home,Blender,1,475.06,475.06,2665
+1770,2023-09-16,West,Beauty,Face Cream,4,246.87,987.48,2863
+1771,2023-11-02,South,Electronics,Laptop,2,250.79,501.58,2586
+1772,2023-09-25,West,Beauty,Face Cream,1,285.73,285.73,2406
+1773,2023-02-23,West,Beauty,Lipstick,3,260.52,781.56,2760
+1774,2023-08-24,East,Clothing,T-Shirt,3,292.87,878.61,2690
+1775,2023-08-10,West,Electronics,Headphones,5,490.56,2452.8,2081
+1776,2023-09-08,East,Clothing,T-Shirt,4,415.48,1661.92,2750
+1777,2023-11-09,East,Beauty,Shampoo,4,405.23,1620.92,2162
+1778,2023-04-22,West,Electronics,Laptop,1,39.14,39.14,2940
+1779,2023-09-12,East,Sports,Yoga Mat,1,323.7,323.7,2736
+1780,2023-10-30,West,Beauty,Shampoo,3,162.83,488.49,2322
+1781,2023-07-26,North,Clothing,Sneakers,3,25.09,75.27,2942
+1782,2023-08-17,South,Beauty,Lipstick,5,463.93,2319.65,2719
+1783,2023-12-07,East,Electronics,Headphones,2,243.65,487.3,2348
+1784,2023-03-07,South,Clothing,Sneakers,3,437.3,1311.9,2905
+1785,2023-03-16,East,Sports,Dumbbells,2,319.95,639.9,2276
+1786,2023-04-13,North,Electronics,Headphones,4,404.17,1616.68,2663
+1787,2023-07-11,East,Home,Coffee Maker,3,113.25,339.75,2056
+1788,2023-09-09,South,Home,Blender,3,498.93,1496.79,2263
+1789,2023-08-14,West,Electronics,Smartphone,2,415.95,831.9,2326
+1790,2023-10-21,North,Sports,Tennis Racket,3,371.56,1114.68,2024
+1791,2023-11-02,East,Electronics,Headphones,5,372.83,1864.15,2548
+1792,2023-04-08,East,Beauty,Perfume,5,379.18,1895.9,2900
+1793,2023-12-04,East,Sports,Football,4,332.68,1330.72,2126
+1794,2023-10-13,North,Sports,Tennis Racket,1,424.5,424.5,2193
+1795,2023-12-01,South,Beauty,Face Cream,1,364.34,364.34,2973
+1796,2023-12-13,South,Sports,Yoga Mat,4,209.48,837.92,2357
+1797,2023-11-04,East,Home,Lamp,3,180.92,542.76,2770
+1798,2023-09-06,North,Sports,Yoga Mat,4,292.75,1171.0,2991
+1799,2023-06-15,East,Clothing,Sneakers,2,12.98,25.96,2082
+1800,2023-12-01,West,Sports,Dumbbells,3,435.78,1307.34,2065
+1801,2023-01-30,East,Electronics,Laptop,1,255.31,255.31,2745
+1802,2023-09-04,South,Clothing,Sneakers,4,356.47,1425.88,2187
+1803,2023-04-16,South,Sports,Football,2,45.72,91.44,2012
+1804,2023-02-20,West,Home,Blender,4,433.07,1732.28,2450
+1805,2023-03-22,East,Home,Coffee Maker,3,20.79,62.37,2230
+1806,2023-05-13,West,Sports,Dumbbells,5,422.69,2113.45,2912
+1807,2023-10-12,East,Beauty,Face Cream,1,117.44,117.44,2780
+1808,2023-05-18,West,Home,Vacuum,5,115.17,575.85,2786
+1809,2023-07-03,West,Home,Vacuum,1,382.21,382.21,2030
+1810,2023-11-26,West,Home,Lamp,1,362.7,362.7,2543
+1811,2023-09-30,East,Beauty,Face Cream,2,297.07,594.14,2455
+1812,2023-12-06,West,Sports,Dumbbells,4,322.17,1288.68,2881
+1813,2023-03-10,South,Home,Blender,2,359.84,719.68,2052
+1814,2023-02-03,North,Beauty,Face Cream,4,80.01,320.04,2470
+1815,2023-09-19,West,Sports,Yoga Mat,2,206.71,413.42,2926
+1816,2023-02-22,West,Home,Blender,2,75.58,151.16,2353
+1817,2023-07-24,East,Sports,Yoga Mat,3,143.06,429.18,2560
+1818,2023-05-06,South,Clothing,Jacket,1,10.07,10.07,2860
+1819,2023-08-23,North,Sports,Tennis Racket,2,360.37,720.74,2725
+1820,2023-02-12,West,Sports,Tennis Racket,1,40.72,40.72,2817
+1821,2023-08-28,North,Beauty,Shampoo,1,176.78,176.78,2939
+1822,2023-04-21,North,Home,Blender,1,50.53,50.53,2667
+1823,2023-09-06,South,Clothing,Jacket,3,415.09,1245.27,2618
+1824,2023-05-31,West,Beauty,Perfume,3,286.84,860.52,2673
+1825,2023-07-02,North,Home,Coffee Maker,4,290.19,1160.76,2849
+1826,2023-12-02,East,Electronics,Headphones,3,222.57,667.71,2176
+1827,2023-04-05,West,Clothing,Jeans,4,340.82,1363.28,2400
+1828,2023-01-08,West,Home,Coffee Maker,2,30.72,61.44,2924
+1829,2023-12-26,East,Beauty,Face Cream,1,465.78,465.78,2728
+1830,2023-07-03,North,Electronics,Smartwatch,2,78.17,156.34,2724
+1831,2023-10-08,North,Home,Coffee Maker,5,439.0,2195.0,2100
+1832,2023-07-14,East,Electronics,Smartphone,1,146.44,146.44,2522
+1833,2023-12-18,West,Home,Lamp,1,341.29,341.29,2792
+1834,2023-07-14,East,Clothing,Sneakers,1,61.63,61.63,2978
+1835,2023-06-04,West,Sports,Football,3,325.63,976.89,2809
+1836,2023-04-03,North,Sports,Dumbbells,1,186.42,186.42,2303
+1837,2023-06-09,North,Home,Blender,4,434.25,1737.0,2354
+1838,2023-03-02,North,Electronics,Laptop,2,320.87,641.74,2226
+1839,2023-05-02,South,Clothing,Jeans,4,11.41,45.64,2454
+1840,2023-02-20,East,Beauty,Face Cream,1,101.15,101.15,2740
+1841,2023-10-04,West,Beauty,Shampoo,5,213.74,1068.7,2897
+1842,2023-01-05,South,Clothing,Sneakers,1,332.1,332.1,2458
+1843,2023-04-02,West,Clothing,Sneakers,1,400.16,400.16,2854
+1844,2023-06-19,West,Electronics,Smartphone,5,27.61,138.05,2904
+1845,2023-11-13,West,Beauty,Shampoo,4,371.91,1487.64,2027
+1846,2023-01-22,South,Electronics,Smartphone,4,35.58,142.32,2539
+1847,2023-11-22,North,Home,Blender,1,446.21,446.21,2251
+1848,2023-01-01,East,Beauty,Face Cream,3,190.22,570.66,2312
+1849,2023-05-13,West,Home,Vacuum,1,64.64,64.64,2649
+1850,2023-08-21,West,Electronics,Laptop,5,141.12,705.6,2052
+1851,2023-01-12,West,Beauty,Lipstick,2,17.2,34.4,2676
+1852,2023-12-12,North,Beauty,Shampoo,2,19.47,38.94,2867
+1853,2023-02-15,West,Home,Lamp,2,25.4,50.8,2386
+1854,2023-02-03,East,Beauty,Face Cream,1,453.97,453.97,2883
+1855,2023-03-19,South,Beauty,Perfume,5,237.41,1187.05,2739
+1856,2023-08-06,South,Home,Blender,2,264.33,528.66,2229
+1857,2023-10-28,South,Home,Blender,1,162.81,162.81,2155
+1858,2023-03-14,West,Home,Vacuum,1,265.44,265.44,2697
+1859,2023-10-09,West,Sports,Yoga Mat,4,71.52,286.08,2692
+1860,2023-09-06,West,Sports,Yoga Mat,2,387.38,774.76,2733
+1861,2023-02-16,South,Beauty,Face Cream,1,68.9,68.9,2133
+1862,2023-05-01,South,Sports,Dumbbells,5,177.48,887.4,2054
+1863,2023-08-02,West,Clothing,Jacket,2,119.4,238.8,2824
+1864,2023-08-27,East,Beauty,Perfume,4,10.66,42.64,2554
+1865,2023-02-25,South,Electronics,Smartwatch,5,326.76,1633.8,2646
+1866,2023-12-16,West,Clothing,Sneakers,4,425.06,1700.24,2456
+1867,2023-04-17,West,Sports,Tennis Racket,3,416.58,1249.74,2982
+1868,2023-11-15,South,Sports,Tennis Racket,1,152.66,152.66,2044
+1869,2023-02-17,South,Electronics,Headphones,3,158.43,475.29,2194
+1870,2023-03-02,East,Home,Blender,5,121.84,609.2,2609
+1871,2023-12-03,South,Clothing,Jacket,2,247.2,494.4,2078
+1872,2023-01-26,North,Sports,Tennis Racket,4,242.17,968.68,2217
+1873,2023-10-19,East,Beauty,Perfume,4,479.32,1917.28,2392
+1874,2023-09-14,North,Beauty,Lipstick,5,270.06,1350.3,2979
+1875,2023-01-08,West,Sports,Yoga Mat,2,325.85,651.7,2799
+1876,2023-04-23,East,Electronics,Smartphone,4,390.69,1562.76,2528
+1877,2023-12-21,East,Electronics,Smartwatch,3,365.56,1096.68,2198
+1878,2023-09-10,West,Home,Blender,2,449.08,898.16,2024
+1879,2023-06-29,South,Electronics,Smartphone,2,164.42,328.84,2338
+1880,2023-07-26,West,Beauty,Lipstick,3,491.01,1473.03,2455
+1881,2023-10-30,South,Clothing,Jeans,4,200.2,800.8,2411
+1882,2023-05-07,East,Clothing,T-Shirt,3,137.35,412.05,2048
+1883,2023-02-25,South,Beauty,Lipstick,4,175.3,701.2,2437
+1884,2023-08-02,East,Home,Lamp,4,274.02,1096.08,2158
+1885,2023-01-14,North,Beauty,Lipstick,1,348.1,348.1,2793
+1886,2023-01-28,North,Clothing,Sneakers,1,466.0,466.0,2595
+1887,2023-03-19,South,Home,Vacuum,4,122.82,491.28,2247
+1888,2023-08-04,East,Clothing,Jeans,1,479.39,479.39,2922
+1889,2023-12-31,West,Clothing,Sneakers,2,128.53,257.06,2572
+1890,2023-06-03,West,Clothing,Jacket,2,343.01,686.02,2452
+1891,2023-01-14,North,Sports,Tennis Racket,2,277.96,555.92,2301
+1892,2023-07-06,East,Electronics,Smartwatch,5,234.71,1173.55,2002
+1893,2023-11-08,West,Home,Coffee Maker,5,245.85,1229.25,2492
+1894,2023-01-07,North,Home,Blender,3,340.43,1021.29,2720
+1895,2023-01-03,North,Sports,Dumbbells,3,398.64,1195.92,2522
+1896,2023-04-21,South,Beauty,Shampoo,4,332.97,1331.88,2680
+1897,2023-08-26,West,Sports,Yoga Mat,4,476.2,1904.8,2559
+1898,2023-12-29,East,Home,Lamp,3,490.76,1472.28,2331
+1899,2023-08-27,West,Home,Vacuum,3,234.89,704.67,2273
+1900,2023-10-01,North,Home,Blender,3,96.29,288.87,2869
+1901,2023-10-21,North,Electronics,Smartwatch,2,490.78,981.56,2259
+1902,2023-08-15,West,Electronics,Smartphone,4,398.37,1593.48,2570
+1903,2023-01-15,West,Sports,Football,5,472.41,2362.05,2618
+1904,2023-07-11,East,Clothing,Jeans,3,265.52,796.56,2449
+1905,2023-04-29,North,Clothing,Jacket,2,381.08,762.16,2140
+1906,2023-01-28,North,Home,Lamp,2,243.68,487.36,2351
+1907,2023-07-21,North,Home,Vacuum,4,131.2,524.8,2832
+1908,2023-02-08,South,Sports,Dumbbells,3,336.63,1009.89,2186
+1909,2023-09-30,North,Sports,Football,4,286.89,1147.56,2853
+1910,2023-08-19,West,Electronics,Smartphone,5,254.46,1272.3,2136
+1911,2023-03-27,South,Electronics,Smartphone,5,14.43,72.15,2612
+1912,2023-05-06,North,Beauty,Shampoo,4,463.84,1855.36,2937
+1913,2023-10-27,North,Electronics,Laptop,3,32.57,97.71,2169
+1914,2023-01-25,West,Sports,Yoga Mat,4,97.17,388.68,2566
+1915,2023-05-25,West,Electronics,Smartphone,3,134.37,403.11,2154
+1916,2023-01-13,North,Electronics,Headphones,1,207.35,207.35,2875
+1917,2023-07-31,East,Home,Lamp,5,10.22,51.1,2739
+1918,2023-01-25,South,Clothing,Sneakers,1,85.37,85.37,2246
+1919,2023-03-09,North,Clothing,T-Shirt,3,477.88,1433.64,2128
+1920,2023-03-08,West,Beauty,Face Cream,1,382.89,382.89,2752
+1921,2023-08-21,South,Home,Vacuum,3,202.3,606.9,2628
+1922,2023-04-19,South,Sports,Tennis Racket,3,38.27,114.81,2358
+1923,2023-05-26,South,Electronics,Headphones,3,145.02,435.06,2016
+1924,2023-04-21,East,Electronics,Smartwatch,2,496.3,992.6,2860
+1925,2023-08-16,South,Sports,Dumbbells,4,291.18,1164.72,2081
+1926,2023-04-21,North,Clothing,Jacket,4,425.16,1700.64,2768
+1927,2023-02-03,North,Clothing,Jacket,2,439.9,879.8,2403
+1928,2023-04-21,South,Home,Vacuum,4,23.48,93.92,2314
+1929,2023-09-21,North,Sports,Dumbbells,3,378.37,1135.11,2900
+1930,2023-08-24,West,Clothing,Sneakers,2,478.6,957.2,2277
+1931,2023-03-24,West,Electronics,Smartphone,2,342.98,685.96,2936
+1932,2023-02-11,North,Beauty,Perfume,5,221.38,1106.9,2255
+1933,2023-04-11,South,Home,Lamp,3,286.03,858.09,2660
+1934,2023-01-06,East,Sports,Tennis Racket,3,169.91,509.73,2882
+1935,2023-06-29,West,Beauty,Face Cream,3,80.47,241.41,2198
+1936,2023-10-09,North,Electronics,Headphones,2,447.35,894.7,2404
+1937,2023-11-16,South,Electronics,Laptop,4,413.35,1653.4,2083
+1938,2023-08-14,West,Electronics,Headphones,2,110.29,220.58,2220
+1939,2023-11-11,West,Beauty,Lipstick,1,154.89,154.89,2111
+1940,2023-12-31,North,Sports,Tennis Racket,4,321.66,1286.64,2474
+1941,2023-08-17,East,Beauty,Face Cream,4,154.67,618.68,2994
+1942,2023-10-16,North,Electronics,Laptop,5,235.4,1177.0,2366
+1943,2023-05-30,South,Beauty,Face Cream,3,419.55,1258.65,2188
+1944,2023-10-04,West,Beauty,Lipstick,4,349.87,1399.48,2535
+1945,2023-07-17,East,Beauty,Perfume,2,414.15,828.3,2289
+1946,2023-03-11,North,Sports,Yoga Mat,1,237.01,237.01,2180
+1947,2023-04-22,West,Clothing,T-Shirt,4,218.36,873.44,2580
+1948,2023-01-04,North,Electronics,Smartwatch,5,385.12,1925.6,2824
+1949,2023-12-16,North,Home,Vacuum,5,214.12,1070.6,2565
+1950,2023-11-27,North,Electronics,Smartphone,5,364.33,1821.65,2679
+1951,2023-11-14,East,Clothing,Sneakers,5,158.93,794.65,2514
+1952,2023-12-16,South,Beauty,Lipstick,3,35.43,106.29,2963
+1953,2023-04-05,East,Home,Vacuum,4,161.94,647.76,2510
+1954,2023-06-01,East,Electronics,Headphones,4,373.53,1494.12,2964
+1955,2023-11-07,North,Sports,Dumbbells,5,217.09,1085.45,2305
+1956,2023-05-17,West,Home,Blender,5,359.18,1795.9,2410
+1957,2023-09-04,North,Sports,Dumbbells,3,98.99,296.97,2381
+1958,2023-08-31,East,Sports,Yoga Mat,3,499.78,1499.34,2739
+1959,2023-01-31,North,Clothing,Jacket,5,275.81,1379.05,2967
+1960,2023-02-09,South,Beauty,Perfume,1,196.54,196.54,2798
+1961,2023-08-17,North,Beauty,Perfume,2,357.57,715.14,2442
+1962,2023-02-05,North,Electronics,Smartphone,2,392.51,785.02,2520
+1963,2023-08-11,West,Sports,Dumbbells,1,476.59,476.59,2009
+1964,2023-01-06,North,Clothing,Jeans,1,187.24,187.24,2559
+1965,2023-11-18,South,Beauty,Shampoo,4,319.76,1279.04,2634
+1966,2023-08-08,West,Home,Vacuum,5,284.44,1422.2,2752
+1967,2023-03-16,North,Home,Lamp,1,357.16,357.16,2562
+1968,2023-01-04,North,Beauty,Lipstick,4,486.49,1945.96,2894
+1969,2023-12-01,South,Beauty,Perfume,2,351.63,703.26,2095
+1970,2023-05-14,West,Clothing,T-Shirt,3,403.72,1211.16,2406
+1971,2023-04-28,East,Electronics,Smartwatch,2,367.2,734.4,2637
+1972,2023-04-04,North,Home,Lamp,1,144.3,144.3,2762
+1973,2023-03-03,North,Beauty,Shampoo,1,105.67,105.67,2140
+1974,2023-07-13,East,Home,Vacuum,4,489.48,1957.92,2514
+1975,2023-12-01,South,Beauty,Lipstick,1,353.57,353.57,2075
+1976,2023-07-22,West,Sports,Dumbbells,5,474.07,2370.35,2064
+1977,2023-01-26,South,Clothing,Jeans,1,196.45,196.45,2782
+1978,2023-06-22,North,Electronics,Smartwatch,4,395.24,1580.96,2127
+1979,2023-10-27,North,Clothing,Jacket,4,198.33,793.32,2850
+1980,2023-05-13,West,Home,Blender,3,421.11,1263.33,2487
+1981,2023-11-22,South,Home,Blender,2,311.8,623.6,2673
+1982,2023-04-28,West,Beauty,Face Cream,5,57.78,288.9,2727
+1983,2023-11-20,South,Sports,Football,3,255.53,766.59,2901
+1984,2023-10-02,North,Home,Blender,1,271.8,271.8,2167
+1985,2023-07-31,East,Clothing,Sneakers,3,220.5,661.5,2452
+1986,2023-08-13,North,Sports,Football,3,246.31,738.93,2999
+1987,2023-01-20,West,Beauty,Face Cream,5,481.14,2405.7,2957
+1988,2023-04-23,West,Electronics,Headphones,3,476.71,1430.13,2591
+1989,2023-05-20,East,Clothing,Jeans,3,440.88,1322.64,2088
+1990,2023-02-16,West,Home,Lamp,4,341.8,1367.2,2427
+1991,2023-01-01,West,Home,Lamp,2,436.99,873.98,2882
+1992,2023-03-31,North,Home,Vacuum,1,400.37,400.37,2518
+1993,2023-05-22,North,Clothing,Jeans,3,426.83,1280.49,2594
+1994,2023-11-16,South,Clothing,T-Shirt,3,15.96,47.88,2463
+1995,2023-02-07,East,Sports,Tennis Racket,4,101.59,406.36,2011
+1996,2023-10-20,East,Sports,Football,5,160.32,801.6,2282
+1997,2023-05-19,East,Clothing,Sneakers,4,314.43,1257.72,2096
+1998,2023-12-22,North,Sports,Dumbbells,5,369.02,1845.1,2845
+1999,2023-11-29,East,Electronics,Smartphone,5,43.49,217.45,2058
